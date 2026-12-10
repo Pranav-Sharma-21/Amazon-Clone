@@ -1,0 +1,283 @@
+*{
+    margin:0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #0a4a38;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height: 40px;
+    width: 113px;
+}
+
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 40px;
+    width: 100%;
+}
+
+.border{
+    border: 2px solid transparent;
+}
+
+.border:hover{
+    border: 2px solid white;
+}
+
+/** box2 **/
+.add-first{
+    color: #CCCCCC;
+    font-size: 0.8rem;
+    margin-left: 21px;
+}
+
+.add-sec{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/** box3 **/
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: red;
+    width: 830px;
+    height: 40px;
+    border-radius: 5px;
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    width: 40px;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border: none;
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d6409f;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: rgb(12, 124, 21);
+}
+
+.nav-search:hover{
+    border: 2px solid pink;
+}
+
+/** box4 **/
+.lang{
+    display: flex;
+    align-items: center;
+    background-color: #0a4a38;
+    gap: 8px;
+}
+
+.flag{
+    background-image: url(american_flag.jpg);
+    background-size: cover;
+    height: 22px;
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.lang-search{
+    background-color: #0a4a38;
+    color: white;
+    border: none;
+    font-size: 12px;
+}
+
+/**box5**/
+span{
+    font-size: 0.8rem;
+}
+
+.nav-sec{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/**box6**/
+.nav-cart i {
+    font-size: 30px;
+}
+
+.nav-cart{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/** panel **/
+.panel{
+    height: 40px;
+    background-color: #0b5f49;
+    display:flex;
+    color: white;
+    align-items: center;
+    justify-content: left;
+}
+
+.panel-ops p{
+    display: inline-block; 
+    margin-left: 15px;
+}
+
+.panel-ops{
+    width: 70%;
+    font-size: 0.9rem;
+}
+
+/**hero-section**/
+.hero-section{
+    display: flex;
+    overflow: auto 0;
+    justify-content: center;
+    gap: 10px;
+    box-sizing: border-box;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(248, 237, 237);
+}
+
+.card img{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 290px;
+    border-radius: 15px;
+    height: 480px;
+}
+
+.one,.two,.three,.four,.five{
+    position: relative;
+}
+
+h2,small{
+    position: absolute;
+    color: white;
+    padding-left: 10px;
+}
+
+small{
+    top: 10px;
+    font-size: 20px;
+}
+
+h2{
+    display: flex;
+    flex-wrap: wrap;
+    top: 30px;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.two h2{
+    top: 2px;
+}
+
+/** decor **/
+.decor-in{
+    display: flex;
+    overflow: auto 0;
+    justify-content: center;
+}
+
+.decor-out{
+    background-color: #3da37e;
+    height: 300px;
+}
+
+.decor{
+    position: relative;
+    background-color: white;
+    border-radius: 5px;
+    height: 250px;
+    width: 150px;
+}
+
+.decor-text{
+    position: relative;
+    left: 280px;
+    padding: 5px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.decor img{
+    position: relative;
+    border-radius: 5px;
+    width: 150px;
+    height: 150px;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+.discount-box{
+    border: 2px solid rgb(219, 45, 45);
+    background-color: rgb(219, 45, 45);
+    color: white;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    box-sizing: content-box;
+}
+
+.discount-text{
+    color: rgb(219, 45, 45);
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+    font-weight: 800;
+    position: relative;
+
+}
+
+.discount{
+    display: flex;
+    position: absolute;
+    top: 200px;
+}
+
+.first img{
+    height: 250px;
+    background-color: #3da37e;
+}
+
+.decor span{
+    position: relative;
+    top: 30px;
+}
+
+del{
+    font-size: 0.7rem;
+    color: grey;
+}
+
+
+
+
+
+
